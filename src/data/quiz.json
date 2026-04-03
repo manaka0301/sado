@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "question": "茶碗を清めるときに使う布を「茶巾」という。",
+    "answer": true,
+    "explanation": "茶巾は白い麻の布で、茶碗を拭くために使います。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 2,
+    "question": "茶筅（ちゃせん）は金属でできている。",
+    "answer": false,
+    "explanation": "茶筅は竹でできています。穂先を細く割って作られます。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 3,
+    "question": "抹茶を入れる容器で、薄茶に使うものを「棗（なつめ）」という。",
+    "answer": true,
+    "explanation": "棗は木製の漆器で、薄茶用の抹茶を入れます。形がナツメの実に似ていることが名前の由来です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 4,
+    "question": "茶室に入るときは左足から入る。",
+    "answer": false,
+    "explanation": "茶室に入るときは右足から入ります。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 5,
+    "question": "柄杓（ひしゃく）は湯や水を汲むための道具である。",
+    "answer": true,
+    "explanation": "柄杓は竹製で、釜から湯を汲んだり、水指から水を汲むために使います。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 6,
+    "question": "茶道で「お菓子」はお茶を飲んだ後に食べる。",
+    "answer": false,
+    "explanation": "お菓子はお茶をいただく前に食べます。甘いお菓子で口を整えてからお茶を味わいます。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 7,
+    "question": "建水（けんすい）は使った湯や水を捨てるための器である。",
+    "answer": true,
+    "explanation": "建水は「こぼし」とも呼ばれ、不要な湯水を捨てるための器です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 8,
+    "question": "茶杓（ちゃしゃく）はお茶を点てるための道具である。",
+    "answer": false,
+    "explanation": "茶杓は抹茶をすくって茶碗に入れるための道具です。お茶を点てるのは茶筅です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 9,
+    "question": "畳の縁（へり）は踏んではいけない。",
+    "answer": true,
+    "explanation": "畳の縁を踏むことは茶道では禁じられています。縁は家紋が入っていることもあり、敬意を表して踏まないようにします。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 10,
+    "question": "茶道で使うお湯を沸かす道具を「水指」という。",
+    "answer": false,
+    "explanation": "お湯を沸かすのは「釜（かま）」です。水指は水を入れておく容器です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 11,
+    "question": "帛紗（ふくさ）は道具を清めるために使う絹の布である。",
+    "answer": true,
+    "explanation": "帛紗は絹製の布で、棗や茶杓などの道具を清めるために使います。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 12,
+    "question": "薄茶と濃茶では、薄茶の方が格式が高い。",
+    "answer": false,
+    "explanation": "濃茶の方が格式が高いお点前です。茶事では濃茶が主役となります。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 13,
+    "question": "お茶をいただくとき「お点前ちょうだいいたします」と挨拶する。",
+    "answer": true,
+    "explanation": "お茶をいただく前にこの挨拶をして、亭主（お茶を点てた人）への感謝を表します。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 14,
+    "question": "茶道の「一期一会」は「何度でも会える」という意味である。",
+    "answer": false,
+    "explanation": "「一期一会」は「この出会いは一生に一度のもの」という意味で、一回一回の出会いを大切にする心構えです。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 15,
+    "question": "蓋置（ふたおき）は釜の蓋や柄杓を置くための道具である。",
+    "answer": true,
+    "explanation": "蓋置は釜の蓋を置いたり、柄杓の柄を受けたりするための小さな道具です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 16,
+    "question": "茶道では正座のとき、両手は膝の上に置く。",
+    "answer": true,
+    "explanation": "正座のとき、両手は軽く握って膝の上に置きます。指先をそろえるのが美しい所作です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 17,
+    "question": "茶碗は右手だけで持って飲む。",
+    "answer": false,
+    "explanation": "茶碗は右手で取り、左手の上に乗せて両手で支えて飲みます。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 18,
+    "question": "抹茶は「碾茶（てんちゃ）」を石臼で挽いて作る。",
+    "answer": true,
+    "explanation": "碾茶を石臼で細かく挽いたものが抹茶です。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 19,
+    "question": "茶室の入口（にじり口）は立ったまま入れる大きさである。",
+    "answer": false,
+    "explanation": "にじり口は小さく、身をかがめて（にじって）入ります。身分の高低に関わらず頭を下げて入ることで、平等を表しています。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 20,
+    "question": "茶花（ちゃばな）は茶室の床の間に飾る花のことである。",
+    "answer": true,
+    "explanation": "茶花は季節の花を簡素に生けたもので、茶室の床の間を彩ります。",
+    "difficulty": "beginner"
+  },
+  {
+    "id": 21,
+    "question": "濃茶ではお茶を棗に入れる。",
+    "answer": false,
+    "explanation": "濃茶では茶入（ちゃいれ・陶器製）を使います。棗は薄茶用です。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 22,
+    "question": "薄茶の帛紗さばきは「草（そう）」の形で行う。",
+    "answer": true,
+    "explanation": "帛紗のさばき方には「真・行・草」があり、薄茶では「草」を使います。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 23,
+    "question": "茶筅通しは、お茶を点てた後に行う。",
+    "answer": false,
+    "explanation": "茶筅通しはお茶を点てる前に行い、茶筅の穂先を確認し、茶碗を温めます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 24,
+    "question": "濃茶は複数人で回し飲みするのが正式な作法である。",
+    "answer": true,
+    "explanation": "濃茶は正客から順に回し飲みします。飲み口を紙で拭いてから次の方に回します。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 25,
+    "question": "薄茶を点てるとき、茶杓1杯分の抹茶を使う。",
+    "answer": false,
+    "explanation": "薄茶は茶杓1杯半が目安です。1杯では薄すぎます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 26,
+    "question": "茶碗の正面を客に向けて出すとき、時計回りに2回ほど回す。",
+    "answer": true,
+    "explanation": "亭主は茶碗の正面（絵柄のある方）が客に向くよう、時計回りに約2回転させて出します。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 27,
+    "question": "濃茶を点てるときは「練る」と表現する。",
+    "answer": true,
+    "explanation": "薄茶は「点てる」、濃茶は「練る」と言います。濃茶は泡立てず、とろりと練り上げます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 28,
+    "question": "お茶を飲む前に茶碗を反時計回りに回すのは、正面を避けるためである。",
+    "answer": true,
+    "explanation": "客は茶碗の正面（最も美しい面）に口をつけないよう、反時計回りに2回ほど回してから飲みます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 29,
+    "question": "濃茶の帛紗さばきは薄茶と同じ「草」の形で行う。",
+    "answer": false,
+    "explanation": "濃茶では「真（しん）」のさばき方を使います。薄茶の「草」とは異なります。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 30,
+    "question": "茶入の仕覆（しふく）は茶入を保護するための袋である。",
+    "answer": true,
+    "explanation": "仕覆は裂地（きれじ）で作られた袋で、茶入を大切に保護するために使います。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 31,
+    "question": "柄杓の合（ごう）は下を向けて釜の上に置く。",
+    "answer": false,
+    "explanation": "柄杓の合は上を向けて釜の上に置きます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 32,
+    "question": "道具を運び出す際、建水は最初に運ぶ。",
+    "answer": true,
+    "explanation": "建水を最初に持って入り、続いて棗と茶碗、最後に柄杓と蓋置を運びます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 33,
+    "question": "お点前で道具を片付ける順番は、運び出したときと同じ順番である。",
+    "answer": false,
+    "explanation": "片付けは運び出したときと逆の順番で行います。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 34,
+    "question": "濃茶用の茶筅は、薄茶用よりも穂数が多い。",
+    "answer": true,
+    "explanation": "濃茶用の茶筅は穂数が多く（荒穂）、とろりとした濃茶を練りやすくなっています。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 35,
+    "question": "濃茶では最初から多めの湯を注いで一気に練る。",
+    "answer": false,
+    "explanation": "濃茶はまず少量の湯で練り始め、後から湯を足してさらに練り上げます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 36,
+    "question": "客が茶入や茶杓の拝見を求めることがある。",
+    "answer": true,
+    "explanation": "茶事では客が道具を拝見（鑑賞）することがあり、亭主は清めてから渡します。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 37,
+    "question": "薄茶では、きめ細かい泡が立つように点てるのが理想である。",
+    "answer": true,
+    "explanation": "薄茶はきめ細かい泡が表面を覆うように点てます。泡がないと苦味が強く感じられます。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 38,
+    "question": "茶筅を引き上げるとき「の」の字を書くのは濃茶だけの作法である。",
+    "answer": false,
+    "explanation": "薄茶でも茶筅を引き上げるときに「の」の字を書きます。これにより泡がきれいに仕上がります。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 39,
+    "question": "濃茶の仕上がりは、とろりとゆっくり流れ落ちる程度の濃さが理想である。",
+    "answer": true,
+    "explanation": "濃茶はお餅のようにとろりとした状態が理想です。薄すぎても濃すぎてもいけません。",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 40,
+    "question": "茶碗を温めるのは薄茶だけで、濃茶では温めない。",
+    "answer": false,
+    "explanation": "濃茶でも茶碗を温めます。むしろ濃茶は冷めやすいので、しっかり温めることが大切です。",
+    "difficulty": "intermediate"
+  }
+]

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-matcha: #5B7A5E;
+  --color-matcha-light: #8BAF8E;
+  --color-matcha-dark: #3D5A40;
+  --color-cream: #FAF6F0;
+  --color-usuchairo: #C4A882;
+  --color-usuchairo-light: #DDD0BE;
+  --color-washi: #F5F0E8;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: #333;
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
